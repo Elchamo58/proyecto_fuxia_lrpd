@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "693058773300",
+    "project_id": "fuxia-62823",
+    "storage_bucket": "fuxia-62823.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693058773300:android:448af822dd497b02144561",
+        "android_client_info": {
+          "package_name": "com.upsjb.fuxia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvPYAmjNfT-AaC-d1rO5cCAXspFxwj_gE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
